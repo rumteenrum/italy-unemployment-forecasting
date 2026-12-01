@@ -1,6 +1,6 @@
 # Forecasting Italy’s Unemployment Rate
 
-An R project that compares approaches to modelling Italy’s monthly unemployment rate. It explores trends and seasonality in the unemployment series and examines how industrial production, the euro–US dollar exchange rate, retail turnover, and consumer prices relate to unemployment.
+In this project, I compare approaches to modelling Italy’s monthly unemployment rate and explore its trends and seasonality. I also examine how industrial production, the euro–US dollar exchange rate, retail turnover, and consumer prices relate to unemployment.
 
 ![Italy’s monthly unemployment rate from January 2000 to April 2025](Plots/unemployment_time_series.png)
 
